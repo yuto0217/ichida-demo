@@ -33,7 +33,7 @@ const cards: { page: SitePage; image: string; position?: string }[] = (
  * WELCOME の写真（about.sections の並び順に1枚ずつ、3枚）。紹介の中身に合う写真を選ぶ。
  * 合う写真がなければ写真ライブラリから探し、なければ生成して photos に足す（CLAUDE.md の「WELCOME の作り方」）
  */
-const welcomePhotos = [P.bath1 ?? P.hero, P.meal1, P.welcome]
+const welcomePhotos = [P.bath2 ?? P.hero, P.meal1, P.welcome]
 
 /** 土地の魅力（LOCAL）の写真（about.local.items の並び順） */
 const localPhotos = [P.food, P.spot1, P.spot2]
@@ -68,7 +68,7 @@ export function HomePage({ lang }: { lang: LangCode }) {
         <div className="absolute inset-0 -z-10 bg-linear-to-t from-ink/90 via-ink/30 to-ink/20 md:bg-linear-to-r md:from-ink/80 md:via-ink/30 md:to-transparent" />
         <div className="on-dark mx-auto w-full max-w-7xl px-5 pt-20 pb-16 text-ink-foreground md:px-10 md:pb-28">
           <p className="kicker">{heroKicker(t)}</p>
-          <h1 className="mt-4 font-serif text-[min(2.1rem,7vw)] leading-snug font-medium tracking-[0.12em] md:text-6xl md:leading-[1.45]">
+          <h1 className="mt-4 font-serif text-[min(2.1rem,6.4vw)] leading-snug font-medium tracking-[0.08em] md:text-6xl md:tracking-[0.12em] md:leading-[1.45]">
             {t.home.title.map((line) => (
               <span key={line} className="block">
                 {line}

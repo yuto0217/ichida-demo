@@ -31,7 +31,7 @@ export const en: Content = {
     facilities: { title: 'Facilities', lead: 'Our dining room and baths.' },
     plans: { title: 'Plans', lead: '' },
     access: { title: 'Access', lead: 'About 1 hour from Takayama IC, and a 3-minute walk from the “Shin-Hirayu Onsen” bus stop.' },
-    sightseeing: { title: 'Sightseeing', lead: 'In the middle of the Okuhida Onsen villages, with easy access to Kamikochi, Norikura and the Shinhotaka Ropeway.' },
+    sightseeing: { title: 'Sightseeing', lead: 'Right in the middle of the Okuhida Onsen villages. Kamikochi, Norikura and the Shinhotaka Ropeway are all easy day trips from the inn.' },
     guide: { title: 'Information & FAQ', lead: 'Check-in and check-out, driving in winter, shopping and more.' },
     news: { title: 'News', lead: 'News from the inn.' },
   },
@@ -43,7 +43,7 @@ export const en: Content = {
   },
   home: {
     title: ['Private goemon-buro baths', 'and the best of Hida cuisine.'],
-    lead: 'An inn in Shin-Hirayu Onsen, part of the Okuhida Onsen villages in Takayama, Gifu. Three open-air baths of 100% natural, free-flowing hot spring water, with seasonal flowers and views of the Okuhida mountains. Dinner centers on local Okuhida produce such as Hida beef, and breakfast is “the ultimate tamago-kake-gohan” made with the rare rice “Ryu no Hitomi”.',
+    lead: 'A hot spring inn in Shin-Hirayu Onsen, Okuhida, at the foot of the Northern Alps. Three open-air baths of 100% natural, free-flowing hot spring water, with seasonal flowers and views of the Okuhida mountains. Dinner centers on local Okuhida produce such as Hida beef, and breakfast is “the ultimate tamago-kake-gohan” made with the rare rice “Ryu no Hitomi”.',
     introHeading: 'Enjoy Shin-Hirayu Onsen and the flavors of Hida. An inn with easy access to the Northern Alps',
     cardsHeading: 'Discover Ichida',
   },
@@ -58,12 +58,11 @@ export const en: Content = {
       {
         title: 'Savor a dinner of local ingredients such as Hida beef, and “the ultimate egg on rice” for breakfast',
         body: [
-          'Dinner centers on local Okuhida produce, starting with a small Hida beef steak. Breakfast is “the ultimate tamago-kake-gohan” (raw egg on rice): the large-grained rare rice “Ryu no Hitomi”, discovered in Gero, Gifu, topped with “Okuhida Bijin” eggs from local free-range chickens. Meals are served in a dining room with tables and chairs.',
-          '*The Hida beef steak is not included in the budget plans.',
+          'Dinner centers on local Okuhida produce, starting with a small Hida beef steak. Breakfast is “the ultimate tamago-kake-gohan” (raw egg on rice): the large-grained rare rice “Ryu no Hitomi”, discovered in Gero, Gifu, topped with “Okuhida Bijin” eggs from local free-range chickens.',
         ],
       },
       {
-        title: 'Easy access to Kamikochi, Norikura and the Shinhotaka Ropeway',
+        title: 'Kamikochi, Norikura and Shinhotaka, all easy day trips from the inn',
         body: [
           'The inn is almost in the middle of the Okuhida Onsen villages, halfway to Kamikochi, Norikura and the Shinhotaka Ropeway. After a walk in Kamikochi, a hike on Mt. Norikura or the Northern Alps views from the ropeway, unwind in our hot springs.',
         ],
@@ -75,7 +74,7 @@ export const en: Content = {
       items: [
         { title: 'Kamikochi', text: 'A scenic mountain valley at about 1,500 m. Walk the 1-hour course from Taisho Pond to Kappa Bridge, or go on to Myojin Pond (mid-April to mid-November).' },
         { title: 'Shinhotaka Ropeway', text: 'Japan’s only double-decker gondola takes you to Nishi-Hotakaguchi Station at 2,156 m. The observation deck offers 360-degree views of Mt. Yari, Mt. Kasa and other Northern Alps peaks, and the alpine flower trail is open from May to October.' },
-        { title: 'Norikura', text: 'Mt. Norikura rises to 3,026 m. From mid-May to the end of October, buses run up to Tatamidaira (about 2,700 m). The main peak, Kengamine, is about a 3-hour round trip, and Mt. Daikoku and Mt. Mao take less than an hour. Alpine flowers bloom from mid-July to mid-August.' },
+        { title: 'Norikura', text: 'Mt. Norikura rises to 3,026 m. From mid-May to the end of October, buses run up to Tatamidaira (about 2,700 m). The main peak, Kengamine, is about a 3-hour round trip, and Mt. Daikoku and Mt. Mao take less than an hour. Alpine flowers bloom from mid-July to mid-August, and you can enjoy mountain walks and more.' },
       ],
     },
   },

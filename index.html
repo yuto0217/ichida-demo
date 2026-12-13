@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- ご提案用の見本サイトのため、検索結果には出さない（本番公開時に外す） -->
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#020308" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- 書体。使われる文字の分だけ読み込まれる -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="お宿いちだ（見本サイト）" />
+    <meta property="og:title" content="お宿いちだ｜奥飛騨・新平湯温泉の五右衛門風呂の貸切露天と飛騨牛の宿（見本サイト）" />
+    <meta
+      property="og:description"
+      content="岐阜県高山市、奥飛騨温泉郷・新平湯温泉の「お宿いちだ」のホームページの見本です。五右衛門風呂の貸切露天と、飛騨牛・川魚のお料理の宿です。"
+    />
+    <meta property="og:image" content="/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- 構造化データ（宿の基本情報）。クローラーが JavaScript を実行しなくても読めるよう、ここに直接書く -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LodgingBusiness",
+        "name": "お宿いちだ",
+        "telephone": "+81-578-89-2722",
+        "address": {
+          "@type": "PostalAddress",
+          "postalCode": "506-1432",
+          "addressRegion": "岐阜県",
+          "addressLocality": "高山市",
+          "streetAddress": "奥飛騨温泉郷一重ケ根207-5",
+          "addressCountry": "JP"
+        },
+        "checkinTime": "15:00",
+        "checkoutTime": "09:30",
+        "amenityFeature": {
+          "@type": "LocationFeatureSpecification",
+          "name": "温泉",
+          "value": true
+        }
+      }
+    </script>
+    <title>お宿いちだ｜奥飛騨・新平湯温泉の五右衛門風呂の貸切露天と飛騨牛の宿（見本サイト）</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

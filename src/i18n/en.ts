@@ -43,8 +43,8 @@ export const en: Content = {
   },
   home: {
     title: ['Private goemon-buro baths', 'and the best of Hida cuisine.'],
-    lead: 'A hot spring inn in Shin-Hirayu Onsen, Okuhida, at the foot of the Northern Alps. Three open-air baths of 100% natural, free-flowing hot spring water, with seasonal flowers and views of the Okuhida mountains. Dinner centers on local Okuhida produce such as Hida beef, and breakfast is “the ultimate tamago-kake-gohan” made with the rare rice “Ryu no Hitomi”.',
-    introHeading: 'Enjoy Shin-Hirayu Onsen and the flavors of Hida. An inn with easy access to the Northern Alps',
+    lead: 'A hot spring inn in Shin-Hirayu Onsen at the foot of the Northern Alps, with three free-flowing open-air baths facing the Okuhida mountains. Enjoy Hida beef and other local flavors for dinner, and “the ultimate egg on rice” for breakfast.',
+    introHeading: 'Enjoy Shin-Hirayu Onsen and savor the flavors of Hida',
     cardsHeading: 'Discover Ichida',
   },
   about: {
@@ -56,7 +56,7 @@ export const en: Content = {
         ],
       },
       {
-        title: 'Savor a dinner of local ingredients such as Hida beef, and “the ultimate egg on rice” for breakfast',
+        title: 'Hida beef and local produce for dinner, “the ultimate egg on rice” for breakfast',
         body: [
           'Dinner centers on local Okuhida produce, starting with a small Hida beef steak. Breakfast is “the ultimate tamago-kake-gohan” (raw egg on rice): the large-grained rare rice “Ryu no Hitomi”, discovered in Gero, Gifu, topped with “Okuhida Bijin” eggs from local free-range chickens.',
         ],
@@ -70,7 +70,7 @@ export const en: Content = {
     ],
     local: {
       heading: 'Shin-Hirayu Onsen, Okuhida',
-      lead: 'Shin-Hirayu Onsen lies in the middle of the Okuhida Onsen villages at the foot of the Northern Alps. Stroll through Kamikochi at about 1,500 m, ride the double-decker gondola of the Shinhotaka Ropeway up to 2,156 m, or take a bus to about 2,700 m and hike on Mt. Norikura. Walk the Northern Alps and take in the views.',
+      lead: 'In the middle of the Okuhida Onsen villages, at the foot of the Northern Alps. Stroll Kamikochi, take in the views from the Shinhotaka Ropeway, or hike on Mt. Norikura.',
       items: [
         { title: 'Kamikochi', text: 'A scenic mountain valley at about 1,500 m. Walk the 1-hour course from Taisho Pond to Kappa Bridge, or go on to Myojin Pond (mid-April to mid-November).' },
         { title: 'Shinhotaka Ropeway', text: 'Japan’s only double-decker gondola takes you to Nishi-Hotakaguchi Station at 2,156 m. The observation deck offers 360-degree views of Mt. Yari, Mt. Kasa and other Northern Alps peaks, and the alpine flower trail is open from May to October.' },

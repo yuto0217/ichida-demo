@@ -14,98 +14,119 @@ export const en: Content = {
   area: '',
   nav: {
     home: 'Home',
-    rooms: 'Rooms',
-    onsen: 'Hot Springs',
     cuisine: 'Dining',
-    facilities: 'Facilities',
+    rooms: 'Rooms',
     plans: 'Plans',
-    access: 'Access',
-    sightseeing: 'Sightseeing',
-    guide: 'Information',
-    news: 'News',
+    facilities: 'Facilities',
+    onsen: 'Hot springs',
+    sightseeing: 'Explore',
+    guide: 'Before booking',
+    access: 'Getting here',
+    faq: 'Q&A',
+    story: 'Concept',
+    news: 'Journal',
   },
   pages: {
-    rooms: { title: 'Rooms', lead: 'A small hot spring inn with seven Japanese-style rooms of 8 and 7.5 tatami mats.' },
-    onsen: { title: 'Hot Springs', lead: '100% natural, free-flowing Shin-Hirayu Onsen water. Three open-air baths, including the private goemon-buro bath, surrounded by seasonal flowers and the Okuhida mountains.' },
     cuisine: { title: 'Dining', lead: 'Dishes centered on local Okuhida produce, starting with Hida beef.' },
-    facilities: { title: 'Facilities', lead: 'Our dining room and baths.' },
+    rooms: { title: 'Rooms', lead: 'A small hot spring inn with seven Japanese-style rooms of 8 and 7.5 tatami.' },
     plans: { title: 'Plans', lead: '' },
-    access: { title: 'Access', lead: 'About 1 hour from Takayama IC, and a 3-minute walk from the “Shin-Hirayu Onsen” bus stop.' },
-    sightseeing: { title: 'Sightseeing', lead: 'Right in the middle of the Okuhida Onsen villages. Kamikochi, Norikura and the Shinhotaka Ropeway are all easy day trips from the inn.' },
-    guide: { title: 'Information & FAQ', lead: 'Check-in and check-out, driving in winter, shopping and more.' },
-    news: { title: 'News', lead: 'News from the inn.' },
+    facilities: { title: 'Facilities', lead: 'Our baths and dining room.' },
+    onsen: { title: 'Hot springs', lead: '100% natural, free-flowing Shin-Hirayu Onsen water. Three open-air baths, including a private one with goemon-buro tubs.' },
+    sightseeing: { title: 'Explore the area', lead: 'We are near the middle of the Okuhida Onsen villages. Kamikochi, Norikura and the Shin-Hotaka Ropeway are all easy day trips.' },
+    guide: { title: 'Before booking', lead: 'A few things we would like you to know before you book, so your stay goes smoothly.' },
+    access: { title: 'Getting here', lead: 'About 1 hour from Takayama IC. A 3-minute walk from the Shin-Hirayu Onsen bus stop.' },
+    faq: { title: 'Q&A', lead: 'Frequently asked questions. Please call us with anything else.' },
+    story: { title: 'Concept', lead: 'The story of a small hot spring inn in Shin-Hirayu Onsen, at the foot of the Northern Alps.' },
+    news: { title: 'Journal', lead: 'News and seasonal notes from the inn.' },
   },
   ui: {
     menu: 'Menu',
     skip: 'Skip to content',
     reserveCta: 'Check availability',
     more: 'Learn more',
+    roomCta: 'Check this room',
+    call: 'Call',
   },
   home: {
-    title: ['Private goemon-buro baths', 'and the best of Hida cuisine.'],
-    lead: 'A hot spring inn in Shin-Hirayu Onsen at the foot of the Northern Alps, with three free-flowing open-air baths facing the Okuhida mountains. Enjoy Hida beef and other local flavors for dinner, and “the ultimate egg on rice” for breakfast.',
-    introHeading: 'Enjoy Shin-Hirayu Onsen and savor the flavors of Hida',
-    cardsHeading: 'Discover Ichida',
-  },
-  about: {
-    sections: [
-      {
-        title: 'Relax in free-flowing Shin-Hirayu open-air baths, gazing at the Okuhida mountains',
-        body: [
-          'Our baths use 100% natural, free-flowing Shin-Hirayu Onsen water. There are three open-air baths: one each for men and women, and a private bath with two goemon-buro (iron cauldron) tubs side by side. Surrounded by seasonal flowers, you can soak at leisure while gazing at the Okuhida mountains. In winter, the private open-air bath is decorated with illuminations.',
-        ],
-      },
-      {
-        title: 'Hida beef and local produce for dinner, “the ultimate egg on rice” for breakfast',
-        body: [
-          'Dinner centers on local Okuhida produce, starting with a small Hida beef steak. Breakfast is “the ultimate tamago-kake-gohan” (raw egg on rice): the large-grained rare rice “Ryu no Hitomi”, discovered in Gero, Gifu, topped with “Okuhida Bijin” eggs from local free-range chickens.',
-        ],
-      },
-      {
-        title: 'Kamikochi, Norikura and Shinhotaka, all easy day trips from the inn',
-        body: [
-          'The inn is almost in the middle of the Okuhida Onsen villages, halfway to Kamikochi, Norikura and the Shinhotaka Ropeway. After a walk in Kamikochi, a hike on Mt. Norikura or the Northern Alps views from the ropeway, unwind in our hot springs.',
-        ],
-      },
-    ],
-    local: {
+    title: ['A private goemon-buro bath', 'and the flavors of Hida.'],
+    message: {
+      heading: 'A hot spring inn in Shin-Hirayu,\nat the foot of the Northern Alps',
+      body: [
+        'Oyado Ichida is a small hot spring inn with seven Japanese-style rooms in Shin-Hirayu Onsen, Okuhida. We have three free-flowing open-air baths looking out at the Okuhida mountains.',
+        'Dinner is centered on local Okuhida produce such as Hida beef. For breakfast, we serve “the ultimate tamago-kake-gohan.”',
+      ],
+      signature: '',
+    },
+    cards: {
+      cuisine: 'A small Hida beef steak and char sashimi, and “the ultimate tamago-kake-gohan” in the morning.',
+      onsen: '100% natural and free-flowing, with a private open-air bath of two goemon-buro tubs.',
+      rooms: 'Seven Japanese-style rooms of 8 and 7.5 tatami.',
+      facilities: 'Indoor and open-air baths for men and women, and a dining room with tables and chairs.',
+      sightseeing: 'Day trips to Kamikochi, Norikura and the Shin-Hotaka Ropeway.',
+      guide: 'Shared baths and toilets, no convenience store nearby, and more. Please read before booking.',
+      access: 'About 1 hour from Takayama IC. Free parking.',
+      story: 'The story of a small hot spring inn in Shin-Hirayu Onsen, at the foot of the Northern Alps.',
+    },
+    location: {
       heading: 'Shin-Hirayu Onsen, Okuhida',
-      lead: 'In the middle of the Okuhida Onsen villages, at the foot of the Northern Alps. Stroll Kamikochi, take in the views from the Shinhotaka Ropeway, or hike on Mt. Norikura.',
-      items: [
-        { title: 'Kamikochi', text: 'A scenic mountain valley at about 1,500 m. Walk the 1-hour course from Taisho Pond to Kappa Bridge, or go on to Myojin Pond (mid-April to mid-November).' },
-        { title: 'Shinhotaka Ropeway', text: 'Japan’s only double-decker gondola takes you to Nishi-Hotakaguchi Station at 2,156 m. The observation deck offers 360-degree views of Mt. Yari, Mt. Kasa and other Northern Alps peaks, and the alpine flower trail is open from May to October.' },
-        { title: 'Norikura', text: 'Mt. Norikura rises to 3,026 m. From mid-May to the end of October, buses run up to Tatamidaira (about 2,700 m). The main peak, Kengamine, is about a 3-hour round trip, and Mt. Daikoku and Mt. Mao take less than an hour. Alpine flowers bloom from mid-July to mid-August, and you can enjoy mountain walks and more.' },
+      rows: [
+        { label: 'From Takayama IC (car)', value: 'About 1 hour' },
+        { label: 'From the Shin-Hirayu Onsen bus stop', value: '3 min walk' },
+        { label: 'Kamikochi, Norikura, Shin-Hotaka', value: 'Day trips' },
       ],
     },
   },
+  story: {
+    chapters: [
+      {
+        title: 'Free-flowing Shin-Hirayu water',
+        body: ['Our baths use 100% natural, free-flowing Shin-Hirayu Onsen water. There are two open-air baths for men and women and one private bath. Surrounded by seasonal flowers, you can soak slowly while looking out at the Okuhida mountains.'],
+      },
+      {
+        title: 'A private bath of two goemon-buro tubs',
+        body: ['Our private open-air bath has two goemon-buro tubs side by side, for families or couples. In winter it is lit up with illuminations.'],
+      },
+      {
+        title: 'Local produce and the ultimate tamago-kake-gohan',
+        body: [
+          'Dinner is centered on local Okuhida produce, starting with a small Hida beef steak. Breakfast’s “ultimate tamago-kake-gohan” combines “Ryu no Hitomi,” a rare large-grained rice discovered in Gero, Gifu, with “Okuhida Bijin” eggs from local free-range chickens.',
+        ],
+      },
+      {
+        title: 'Near the middle of Okuhida',
+        body: ['We are near the middle of the Okuhida Onsen villages, between Kamikochi, Norikura and the Shin-Hotaka Ropeway. After a day in the mountains, relax in our hot spring.'],
+      },
+    ],
+  },
+
   rooms: {
     labels: { size: 'Size', beds: 'Bedding', capacity: 'Capacity', view: 'View', facilities: 'Facilities' },
     priceFrom: 'From {price} per adult',
     items: [
       {
         type: 'washitsu',
-        name: 'Japanese-style room (8 tatami)',
-        text: 'A Japanese-style room of 8 tatami mats. All seven rooms are Japanese-style.',
-        size: '8 tatami mats',
+        name: '8-tatami Japanese-style room',
+        text: 'An 8-tatami Japanese-style room. All seven rooms are Japanese-style.',
+        size: '8 tatami',
         beds: '',
         capacity: '',
         view: '',
-        facilities: ['Air conditioning and heating', 'TV', 'Free Wi-Fi', 'Shared bath, toilet and washbasin'],
+        facilities: ['Heating and cooling', 'TV', 'Free Wi-Fi', 'Shared bath, toilet and washbasin'],
       },
       {
         type: 'washitsu',
-        name: 'Japanese-style room (7.5 tatami)',
-        text: 'A Japanese-style room of 7.5 tatami mats.',
-        size: '7.5 tatami mats',
+        name: '7.5-tatami Japanese-style room',
+        text: 'A 7.5-tatami Japanese-style room.',
+        size: '7.5 tatami',
         beds: '',
         capacity: '',
         view: '',
-        facilities: ['Air conditioning and heating', 'TV', 'Free Wi-Fi', 'Shared bath, toilet and washbasin'],
+        facilities: ['Heating and cooling', 'TV', 'Free Wi-Fi', 'Shared bath, toilet and washbasin'],
       },
     ],
     amenities: {
-      heading: 'Amenities',
-      items: ['Second-floor rooms have no refrigerator', 'Please contact us about other amenities'],
+      heading: 'About the rooms',
+      items: ['Second-floor rooms have no refrigerator', 'Baths, toilets and washbasins are shared'],
     },
   },
   onsen: {
@@ -113,17 +134,17 @@ export const en: Content = {
       {
         name: 'Private open-air bath (goemon-buro)',
         hours: '',
-        text: 'A private open-air bath with two goemon-buro tubs side by side, for families and couples. In winter it is decorated with illuminations.',
+        text: 'A private open-air bath with two goemon-buro tubs side by side, for families or couples. In winter it is lit up with illuminations.',
       },
       {
-        name: 'Open-air baths (men / women)',
+        name: 'Open-air baths (one each for men and women)',
         hours: '',
-        text: 'Open-air baths surrounded by seasonal flowers, with views of the Okuhida mountains.',
+        text: 'Surrounded by seasonal flowers, with views of the Okuhida mountains.',
       },
       {
-        name: 'Indoor baths (men / women)',
+        name: 'Indoor baths (one each for men and women)',
         hours: '',
-        text: 'Indoor baths with free-flowing Shin-Hirayu Onsen water.',
+        text: 'Free-flowing Shin-Hirayu Onsen water.',
       },
     ],
     spring: {
@@ -133,26 +154,32 @@ export const en: Content = {
         { label: 'Spring type', value: 'Simple spring' },
         { label: 'Source', value: 'Free-flowing (water added)' },
       ],
-      note: 'Please contact us about the benefits and bathing hours.',
+      note: 'Please contact us about benefits and bathing hours.',
     },
     rules: {
       heading: 'Bathing',
-      items: ['Day-trip bathing is not available', 'Please contact us about the bathing hours'],
+      items: ['We do not offer day-use bathing', 'Please contact us about bathing hours'],
     },
   },
   cuisine: {
+    promises: [
+      'We cook with local Okuhida produce such as Hida beef',
+      'River fish such as char and amago trout',
+      'Breakfast is the ultimate tamago-kake-gohan',
+      'Please tell us about food allergies before booking',
+    ],
     meals: [
       {
         name: 'Dinner',
         style: 'In the dining room',
         time: '',
-        text: 'Dishes centered on local Okuhida produce, such as a small Hida beef steak, char sashimi and salt-grilled amago trout. *The Hida beef steak is not included in the budget plans.',
+        text: 'Dishes centered on local Okuhida produce, such as a small Hida beef steak, char sashimi and salt-grilled amago trout. The Hida beef steak is not included in the budget plans.',
       },
       {
         name: 'Breakfast',
         style: 'In the dining room',
         time: '',
-        text: 'We serve “the ultimate tamago-kake-gohan” (raw egg on rice): the large-grained rare rice “Ryu no Hitomi”, discovered in Gero, Gifu, with “Okuhida Bijin” eggs from local free-range chickens.',
+        text: 'We serve “the ultimate tamago-kake-gohan” (raw egg on rice): the large-grained rare rice “Ryu no Hitomi,” discovered in Gero, Gifu, with “Okuhida Bijin” eggs from local free-range chickens.',
       },
     ],
     menu: {
@@ -162,20 +189,20 @@ export const en: Content = {
     },
     allergy: {
       heading: 'Food allergies',
-      text: 'Please contact us before booking about food allergies.',
+      text: 'Please contact us about food allergies before booking.',
     },
   },
   facilities: {
     items: [
-      { name: 'Private open-air bath', hours: '', text: 'A private open-air bath with two goemon-buro tubs. See “Hot Springs” for details.' },
-      { name: 'Dining room', hours: '', text: 'A dining room with tables and chairs, where dinner and breakfast are served.' },
-      { name: 'Indoor and open-air baths', hours: '', text: 'Indoor and open-air baths for men and women.' },
+      { name: 'Indoor and open-air baths', hours: '', text: 'Separate indoor and open-air baths for men and women. See “Hot springs” for details.' },
+      { name: 'Dining room', hours: '', text: 'A dining room with tables and chairs. Dinner and breakfast are served here.' },
+      { name: 'Private open-air bath', hours: '', text: 'A private open-air bath with two goemon-buro tubs side by side.' },
     ],
   },
   plans: {
-    note: 'Prices are per adult per night, including tax. They vary by date and number of guests.',
+    note: 'Prices are per adult per night, tax included. They vary by date and number of guests.',
     perPerson: 'Per adult',
-    empty: 'No plans are available at the moment.',
+    empty: 'No plans are currently available.',
     book: 'Book this plan',
   },
   access: {
@@ -184,9 +211,9 @@ export const en: Content = {
     mapQuery: '岐阜県高山市奥飛騨温泉郷一重ケ根207-5',
     routes: [
       { label: 'By car', value: 'From Takayama IC (Chubu-Jukan Expressway), about 50 minutes on Route 158 to Hirayu, then about 10 minutes on Route 471.' },
-      { label: 'By bus', value: 'Take a bus bound for Shinhotaka from Matsumoto or Takayama Station, get off at “Shin-Hirayu Onsen” and walk 3 minutes.' },
+      { label: 'By bus', value: 'Take a bus bound for Shin-Hotaka from Matsumoto or Takayama Station, get off at “Shin-Hirayu Onsen” and walk 3 minutes.' },
     ],
-    parking: { heading: 'Parking', text: 'Free parking. Note: in winter, snow tires or chains are required.' },
+    parking: { heading: 'Parking', text: 'Free parking. In winter, studless tires or chains are required.' },
     shuttle: {
       heading: 'Arrival time',
       text: 'Check-in is from 15:00. Please contact us about pick-up.',
@@ -194,15 +221,15 @@ export const en: Content = {
   },
   sightseeing: {
     spots: [
-      { name: 'Kamikochi', distance: '', text: 'A scenic mountain valley at about 1,500 m. Walk the 1-hour course from Taisho Pond to Kappa Bridge, or go on to Myojin Pond. It is open from mid-April to mid-November; private cars are not allowed, so take a bus.' },
-      { name: 'Shinhotaka Ropeway', distance: '', text: 'Japan’s only double-decker gondola takes you up to Nishi-Hotakaguchi Station at 2,156 m. The observation deck offers 360-degree views of Mt. Nishihotaka, Mt. Yari, Mt. Kasa and other Northern Alps peaks. A trail around the summit station shows alpine flowers from May to October.' },
-      { name: 'Norikura', distance: '', text: 'Mt. Norikura rises to 3,026 m. While the Norikura Skyline is open (mid-May to the end of October), buses run up to Tatamidaira (about 2,700 m); drivers change to a shuttle bus at Honokidaira parking. The main peak, Kengamine, is about a 3-hour round trip, and Mt. Daikoku, Mt. Mao and Mt. Fujimi take less than an hour. Alpine flowers bloom from mid-July to mid-August, and autumn leaves from late September to early October.' },
+      { name: 'Kamikochi', distance: '', text: 'A scenic mountain valley at about 1,500 m. Walk about an hour from Taisho Pond to Kappa Bridge, or further to Myojin Pond. Open mid-April to mid-November; private cars cannot enter, so go by bus.' },
+      { name: 'Shin-Hotaka Ropeway', distance: '', text: 'Japan’s only double-decker gondola takes you up to Nishi-Hotakaguchi Station at 2,156 m, with 360-degree views of the Northern Alps, including Mt. Nishi-Hotaka, Mt. Yari and Mt. Kasa. From May to October, alpine plants line the walking paths around the top station.' },
+      { name: 'Norikura', distance: '', text: 'Mt. Norikura rises to 3,026 m. From mid-May to the end of October, buses run up to Tatamidaira (about 2,700 m); drivers change to a shuttle bus at the Honokidaira parking area. The main peak, Kengamine, is about 3 hours round trip, and Mt. Daikoku, Mt. Mao and Mt. Fujimi take under an hour.' },
     ],
     course: {
       heading: 'Shopping near the inn',
       lead: 'There are no convenience stores in Okuhida, so here are the shops nearby.',
       steps: [
-        { time: '2 min by car', title: 'A-Coop supermarket', text: 'Open until 18:00.' },
+        { time: '2 min by car', title: 'A-COOP supermarket', text: 'Open until 18:00.' },
         { time: '5 min walk', title: 'Liquor store', text: '' },
       ],
     },
@@ -213,9 +240,9 @@ export const en: Content = {
       items: [
         { label: 'Check-in', value: 'From 15:00' },
         { label: 'Check-out', value: 'By 9:30' },
-        { label: 'Driving in winter', value: 'Snow tires or chains are required' },
-        { label: 'Pets', value: 'We are sorry, but pets are not allowed' },
-        { label: 'Day-trip bathing', value: 'Not available' },
+        { label: 'Driving in winter', value: 'Studless tires or chains are required' },
+        { label: 'Pets', value: 'We are sorry, but we cannot accept pets' },
+        { label: 'Day-use bathing', value: 'Not available' },
       ],
     },
     cancel: {
@@ -223,18 +250,37 @@ export const en: Content = {
       items: [],
       note: 'Please contact us about the cancellation policy.',
     },
-    faq: {
-      heading: 'FAQ',
-      items: [
-        { q: 'Do rooms have a toilet?', a: 'Baths, toilets and washbasins are shared.' },
-        { q: 'Is there a convenience store nearby?', a: 'There are no convenience stores in Okuhida. There is an A-Coop supermarket 2 minutes by car (open until 18:00) and a liquor store a 5-minute walk away.' },
-        { q: 'What is the private open-air bath like?', a: 'It has two goemon-buro tubs side by side. Families and couples can use it privately.' },
-        { q: 'Can I drive there in winter?', a: 'Snow tires or chains are required.' },
-      ],
-    },
+    before: [
+      { title: 'Baths, toilets and washbasins are shared', text: 'Rooms have no toilet or washbasin. Second-floor rooms also have no refrigerator.' },
+      { title: 'No convenience store nearby', text: 'There is an A-COOP supermarket 2 minutes by car (until 18:00) and a liquor store a 5-minute walk away.' },
+      { title: 'Studless tires or chains in winter', text: 'If you come by car in winter, please fit studless tires or carry chains.' },
+      { title: 'No pets', text: 'We are sorry, but we cannot accept pets.' },
+    ],
+  },
+  faq: {
+    groups: [
+      {
+        heading: 'Hot springs',
+        items: [
+          { q: 'What is the private open-air bath like?', a: 'It has two goemon-buro tubs side by side, for families or couples to use privately.' },
+          { q: 'Can I use the baths without staying?', a: 'We are sorry, but we do not offer day-use bathing.' },
+        ],
+      },
+      {
+        heading: 'Rooms and facilities',
+        items: [
+          { q: 'Is there a toilet in the room?', a: 'Baths, toilets and washbasins are shared.' },
+          { q: 'Is there a convenience store nearby?', a: 'There are no convenience stores in Okuhida. There is an A-COOP supermarket 2 minutes by car (until 18:00) and a liquor store a 5-minute walk away.' },
+        ],
+      },
+      {
+        heading: 'Getting here',
+        items: [{ q: 'Can I drive in winter?', a: 'Studless tires or chains are required.' }],
+      },
+    ],
   },
   reserve: {
-    heading: 'Reservations & Inquiries',
+    heading: 'Reservations & inquiries',
     lead: 'You can also book or ask questions by phone.',
     phoneLabel: 'Phone',
     phone: '+81-578-89-2722',
@@ -244,6 +290,7 @@ export const en: Content = {
   },
   news: {
     heading: 'News',
+    lead: 'News and seasonal notes from the inn.',
     more: 'All news',
     empty: 'No news yet.',
     back: 'Back to home',

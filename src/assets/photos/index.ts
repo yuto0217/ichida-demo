@@ -37,8 +37,8 @@ export const photos: PhotoSet = {
   exterior: road,
   /** トップの WELCOME の3つ目（北アルプスの山並み） */
   welcome: mountain,
-  /** 館内施設のページの上（お食事処の夕食） */
-  lounge: hidagyu,
+  /** 館内のページの上・トップの写真の2枚目・館内の1つ目（男女別の露天風呂） */
+  lounge: rotenburo,
   /** 客室（8畳の和室） */
   room1,
   /** 客室（7畳半の和室） */

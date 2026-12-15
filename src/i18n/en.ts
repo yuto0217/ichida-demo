@@ -288,6 +288,23 @@ export const en: Content = {
     online: 'Check availability online',
     onlineNote: 'This is a sample site. Bookings made here are not sent to the inn.',
   },
+  variants: {
+    a: {
+      hero: ['Autumn mountains,', 'then a goemon bath.'],
+      concept: 'A small hot spring inn in Shin-Hirayu Onsen at the foot of the Northern Alps. Enjoy 100% free-flowing natural hot springs and local Okuhida food such as Hida beef.',
+      points: [
+        { title: 'Private goemon baths', body: 'Two goemon-buro tubs side by side, for families or couples.' },
+        { title: '100% natural hot spring', body: 'Free-flowing Shin-Hirayu water, with indoor and open-air baths for men and women.' },
+        { title: 'The ultimate egg on rice', body: 'Breakfast features our famous tamago-kake-gohan.' },
+      ],
+    },
+    b: {
+      hero: 'At the foot of the Alps',
+      intro:
+        'Near the center of the Okuhida Onsen villages, in Shin-Hirayu Onsen, is a small hot spring inn. Gaze at the Okuhida mountains from open-air baths surrounded by seasonal flowers. In the evening, we serve local Okuhida food such as Hida beef.',
+      closing: 'Spend a quiet mountain night with free-flowing hot springs.',
+    },
+  },
   news: {
     heading: 'News',
     lead: 'News and seasonal notes from the inn.',
